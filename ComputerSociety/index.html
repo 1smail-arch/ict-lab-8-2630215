@@ -3,101 +3,135 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
     <title>ComputerSociety - Home</title>
 </head>
 <body>
-    <a href="index.html"><img src="images/logo.png" alt="Computer Society logo" width="120"></a>
-    <!--What does the browser displays in place of the image if the name is put wrong?-->
-    <!--It shows broken image icon.-->
-    <!--What is the purpose of the alt attribute?-->
-    <!--There are multiple purposes for alt text:
-        1. It is helpful for visually impaired people because they cannot see the image so screen reader will read the alt text which will help them understand the image.
-        2. When user doesnt have a good internet, the image takes time to load or the there is an issue with providers server the browser will display the alt text to help them understand the image.
-        3. Good alt text helps the website to rank higher in google search result and allows your image to appear in google images.
-    -->
-    <nav>
-        <a href="index.html">Home</a> |
-        <a href="events.html">Events</a> |
-        <!--Error message is "Cannot GET /event.html" if there is spelling mistake.-->
-        <a href="register.html">Register</a> |
-        <a href="timetable.html">TimeTable</a> |
-        <a href="#join">Jump to How to join</a>
-    </nav>
-    <!-- Home page content starts here -->
-    <h1>Computer Society</h1>
-    <h2>About Us</h2>
-    <figure>
-        <img src="images/team.jpg" alt="Team logo" width="120">
-        <figcaption>Our team at the 2026 workshop</figcaption>
-    </figure>
-    <!--The image gets streched out if we change height or width ratio.-->
-    <h3>Our Mission</h3>
+    <header>
+        <a href="index.html"><img src="images/logo.png" alt="Computer Society logo" width="120"></a>
+        <!--What does the browser displays in place of the image if the name is put wrong?-->
+        <!--It shows broken image icon.-->
+        <!--What is the purpose of the alt attribute?-->
+        <!--There are multiple purposes for alt text:
+            1. It is helpful for visually impaired people because they cannot see the image so screen reader will read the alt text which will help them understand the image.
+            2. When user doesnt have a good internet, the image takes time to load or the there is an issue with providers server the browser will display the alt text to help them understand the image.
+            3. Good alt text helps the website to rank higher in google search result and allows your image to appear in google images.
+        -->
+        <nav>
+            <a href="index.html">Home</a> |
+            <a href="events.html">Events</a> |
+            <!--Error message is "Cannot GET /event.html" if there is spelling mistake.-->
+            <a href="register.html">Register</a> |
+            <a href="timetable.html">TimeTable</a> |
+            <a href="#join">Jump to How to join</a>
+        </nav>
+        <!-- Home page content starts here -->
+        <h1 id="title">Computer Society</h1>
+    </header>
+    <div class="container">
+        <main>
+            <section>
+                <h2>About Us</h2>
+                <!--Why is an external stylesheet the best choice for a website with ten pages?-->
+                <!--External stylesheet is best because it centralizes your style code, changes are easy to make and reduced compile time and reduce page layout time.-->
+                <figure>
+                    <img src="images/team.jpg" alt="Team logo" width="120">
+                    <figcaption>Our team at the 2026 workshop</figcaption>
+                </figure>
+                <!--The image gets streched out if we change height or width ratio.-->
+            </section>
+            <section>
+                <h3>Our Mission</h3>
 
-        The Air University       Computer Society serves as the ultimate hub for tech enthusiasts, innovators, and aspiring developers on our campus. <br>
-        By hosting hands-on coding hackathons,       technical workshops, and guest lectures from industry experts, the society bridges the gap between academic theory and real-world software engineering. <br>
-        Joining this dynamic community not only sharpens your technical toolkit but also connects you with a powerful network of peers shaping the future of technology. <hr>
+                    The Air University       Computer Society serves as the ultimate hub for tech enthusiasts, innovators, and aspiring developers on our campus. <br>
+                    By hosting hands-on coding hackathons,       technical workshops, and guest lectures from industry experts, the society bridges the gap between academic theory and real-world software engineering. <br>
+                    Joining this dynamic community not only sharpens your technical toolkit but also connects you with a powerful network of peers shaping the future of technology. <hr>
 
-        Welcome to the 
-        <strong>University Computer Society</strong>, 
-        a vibrant hub for tech enthusiasts! Whether you are debugging your first 
-        <em>Hello World</em> 
-        script or optimizing O(n<sup>2</sup>) 
-        algorithms down to O(log<sub>2</sub> n), 
-        we have a place for you. Our weekly workshops feature 
-        <mark>hands-on coding sessions</mark> 
-        where members learn to write clean functions like 
-        <code>initSystem()</code>.
+                    Welcome to the 
+                    <strong>University Computer Society</strong>, 
+                    a vibrant hub for tech enthusiasts! Whether you are debugging your first 
+                    <em>Hello World</em> 
+                    script or optimizing O(n<sup>2</sup>) 
+                    algorithms down to O(log<sub>2</sub> n), 
+                    we have a place for you. Our weekly workshops feature 
+                    <mark>hands-on coding sessions</mark> 
+                    where members learn to write clean functions like 
+                    <code>initSystem()</code>.
 
-        <blockquote>
-            "Talk is cheap. Show me the code." — Linus Torvalds
-        </blockquote>
+                    <blockquote>
+                        "Talk is cheap. Show me the code." — Linus Torvalds
+                    </blockquote>
 
-        Before joining our next hackathon, try running this quick check in your terminal:
+                    Before joining our next hackathon, try running this quick check in your terminal:
 
-        <pre><code>$ git status On branch main Your branch is up to date with 'origin/main'.</code></pre>  
+                    <pre><code>$ git status On branch main Your branch is up to date with 'origin/main'.</code></pre>  
+            </section>
 
-    <h2>What We Do</h2>
-    <ul>
-        <li>Workshops</li>
-        <li>Coding Contests</li>
-        <li>Seminars</li>
-        <li>Project showcases</li>
-    </ul>
+            <section>
+                <h2>What We Do</h2>
+                <ul>
+                    <li>Workshops</li>
+                    <li>Coding Contests</li>
+                    <li>Seminars</li>
+                    <li>Project showcases</li>
+                </ul>
+            </section>
+            <section>
+                <h2 id="join">How to Join</h2>
+                <a href="https://www.w3.org" target="_blank" rel="noopener" title="Open W3C website">Learn about the web</a>
+                <a href="mailto:society@example.com">Email us</a>
+                <ol start="5" type="A">
+                    <li>Open the university website.</li>
+                    <li>Click on the admission link.
+                        <ul>
+                            <li>Undergraduate Admission</li>
+                            <li>Graduate Admission</li>
+                        </ul>
+                    </li>
+                    <li>Fill out the registration form.</li>
+                    <li>Submit your application.</li>
+                </ol>
+            </section>
 
-    <h2 id="join">How to Join</h2>
-    <a href="https://www.w3.org" target="_blank" rel="noopener" title="Open W3C website">Learn about the web</a>
-    <a href="mailto:society@example.com">Email us</a>
-    <ol start="5" type="A">
-        <li>Open the university website.</li>
-        <li>Click on the admission link.
-            <ul>
-                <li>Undergraduate Admission</li>
-                <li>Graduate Admission</li>
-            </ul>
-        </li>
-        <li>Fill out the registration form.</li>
-        <li>Submit your application.</li>
-    </ol>
+            <section>
+                <h2>Glossary</h2>
+                <dl>
+                    <dt>HTML</dt>
+                    <dd>The standard markup language used to structure and format content for display in a Web Browser.</dd>
+                    <dt>Browser</dt>
+                    <dd>A software application used to access, retrieve, and display web pages and content from the internet. </dd>
+                    <dt>URL</dt>
+                    <dd>The web address used to locate and access a specific resource or page on the internet. </dd>
+                </dl>
+            </section>
+        </main>
+        <aside>
+            <h3>Announcement</h3>
+            <h3>Important News</h3>
+            <h2>News</h2>
+            <article>
+                <h3>AUCS Speed Programming Challenge 2026</h3>
+                <p><strong>Date:</strong> Decembver 10, 2026</p>
+                <p class="note">Registration are now open for our annual inter-derpartmental coding competition. From a team of three and compete for cash prizes and certificates.</p>
+            </article>
 
-    <h2>Glossary</h2>
-    <dl>
-        <dt>HTML</dt>
-        <dd>The standard markup language used to structure and format content for display in a Web Browser.</dd>
-        <dt>Browser</dt>
-        <dd>A software application used to access, retrieve, and display web pages and content from the internet. </dd>
-        <dt>URL</dt>
-        <dd>The web address used to locate and access a specific resource or page on the internet. </dd>
-    </dl>
-
+            <article>
+                <h3>Hands-on Workshop: Introduction to Web & AI</h3>
+                <p><strong>Date:</strong> December 18, 2026</p>
+                <p>Join us in the main Auditorium for a practical session led by industry alumni. Bring your laptops to build and deploy your first AI-powered web app.</p>
+            </article>
+        </aside>
+    </div>
     <!-- Does the comment appear in the browser? -->
     <!-- No, it doesn't. -->
 
     <!-- When is a comment useful? -->
     <!-- Comments are useful when you are working with the team. Comments makes others code easier to understand. Or AI puts comments when you are vibe coding to understand what really is happening.-->
 
-    <h3>Testing h3 tag</h3>
-    <h4>Testing h4 tag</h4>
-    <h5>Testing h5 tag</h5>
-    <h6>Testing h6 tag</h6>
+    <footer> 
+        &copy; 2026 Computer Society
+        <br>
+        <p>Contact me: <a href="mainto:adfirma098@gmail.com">adfirma098@gmail.com</a></p>
+    </footer>
 </body>
 </html>
