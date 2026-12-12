@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Plan Your Trip | Explore Swat</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body id="top">
+    <header class="site-header">
+      <a class="logo" href="index.html"><span>SWAT.</span><small>A JOURNEY NORTH</small></a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="visit.html">Visitor Guide</a>
+        <a class="active" href="plan.html">Plan Your Trip</a>
+      </nav>
+    </header>
+    <div class="content-layout">
+      <main>
+        <section class="page-intro">
+          <p class="eyebrow">THE TRIP PLANNER</p>
+          <h1>Start with the details.</h1>
+          <p>Plan a possible visit by noting dates, group size, transport and interests. This form stays in your browser and does not make a booking.</p>
+        </section>
+        <form id="trip-form" method="get">
+          <fieldset>
+            <legend>01 — Traveller details</legend>
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="full-name">Full name</label>
+                <input
+                  id="full-name"
+                  name="full-name"
+                  type="text"
+                  placeholder="e.g., Ayesha Khan"
+                  required
+                  autofocus
+                  autocomplete="name"
+                >
+              </div>
+              <div class="form-field">
+                <label for="email">Email address</label>
+                <input id="email" name="email" type="email" required autocomplete="email">
+              </div>
+              <div class="form-field">
+                <label for="mobile">Mobile number</label>
+                <input
+                  id="mobile"
+                  name="mobile"
+                  type="tel"
+                  required
+                  pattern="03[0-9]{9}"
+                  placeholder="03XXXXXXXXX"
+                  title="Enter a Pakistani mobile number, for example 03001234567"
+                >
+              </div>
+              <div class="form-field">
+                <label for="departure">Departure city</label>
+                <input id="departure" name="departure" type="text" list="cities" required>
+                <datalist id="cities">
+                  <option value="Islamabad"></option>
+                  <option value="Peshawar"></option>
+                  <option value="Lahore"></option>
+                  <option value="Karachi"></option>
+                  <option value="Rawalpindi"></option>
+                  <option value="Mingora"></option>
+                </datalist>
+              </div>
+              <div class="form-field">
+                <label for="travellers">Number of travellers</label>
+                <input
+                  id="travellers"
+                  name="travellers"
+                  type="number"
+                  min="1"
+                  max="12"
+                  value="1"
+                  required
+                >
+              </div>
+              <div class="form-field">
+                <label for="arrival-date">Arrival date</label>
+                <input id="arrival-date" name="arrival-date" type="date" min="2026-12-10" required>
+              </div>
+              <div class="form-field">
+                <label for="arrival-time">Arrival time</label>
+                <input id="arrival-time" name="arrival-time" type="time">
+              </div>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>02 — Your preferences</legend>
+            <p class="field-title">Trip type <span>(choose one)</span></p>
+            <div class="choice-list">
+              <label><input type="radio" name="trip-type" value="solo" required checked> Solo</label>
+              <label><input type="radio" name="trip-type" value="family"> Family</label>
+              <label><input type="radio" name="trip-type" value="friends"> Friends</label>
+            </div>
+            <div class="form-field">
+              <label for="transport">Preferred transport</label>
+              <select id="transport" name="transport" required>
+                <optgroup label="By road">
+                  <option value="bus" selected>Bus</option>
+                  <option value="car">Car</option>
+                  <option value="van">Van</option>
+                </optgroup>
+                <optgroup label="By air">
+                  <option value="flight-islamabad">Flight to Islamabad, then road</option>
+                  <option value="flight-peshawar">Flight to Peshawar, then road</option>
+                </optgroup>
+              </select>
+            </div>
+            <p class="field-title">Activities <span>(select any that interest you)</span></p>
+            <div class="choice-list">
+              <label><input type="checkbox" name="activities" value="hiking"> Hiking</label>
+              <label><input type="checkbox" name="activities" value="photography"> Photography</label>
+              <label><input type="checkbox" name="activities" value="heritage"> Heritage visits</label>
+              <label><input type="checkbox" name="activities" value="food"> Local food</label>
+            </div>
+            <div class="form-field">
+              <label for="budget">Estimated budget per person (PKR)</label>
+              <input
+                id="budget"
+                name="budget"
+                type="range"
+                min="5000"
+                max="100000"
+                step="5000"
+                value="30000"
+              >
+              <small>Example starts at PKR 30,000. Adjust the slider to choose your estimated budget; this is not a quoted trip price.</small>
+            </div>
+            <div class="form-field">
+              <label for="notes">Additional notes</label>
+              <textarea
+                id="notes"
+                name="notes"
+                rows="5"
+                cols="40"
+                maxlength="250"
+                placeholder="Write a short note (up to 250 characters)"
+              ></textarea>
+            </div>
+            <label class="agreement">
+              <input type="checkbox" name="agreement" value="yes" required>
+              I agree to be contacted.
+            </label>
+            <small class="form-note">This is a classroom demo; no details are sent to a travel provider.</small>
+          </fieldset>
+          <p id="form-note" class="form-note" role="status">This form uses GET for the assignment. Submitting displays the entered values in the address bar, so use practice details rather than private information.</p>
+          <div class="form-actions">
+            <button class="button-link" type="submit">Send Plan</button>
+            <button class="reset-button" type="reset">Clear</button>
+          </div>
+        </form>
+      </main>
+      <aside>
+        <section class="sidebar-block advisory-card">
+          <p class="eyebrow">LOCAL TRAVEL UPDATES</p>
+          <h2>Contact KP Tourism</h2>
+          <p>Call 1422 for KP tourism updates. For emergencies, call 911 (PEHL) or 1122 (Rescue 1122).</p>
+          <a href="https://www.kptourism.com/warning?type=travel_update" target="_blank" rel="noopener">KP Tourism travel updates ↗</a>
+        </section>
+        <section class="sidebar-block">
+          <p class="eyebrow">BEFORE YOU GO</p>
+          <h2>Keep it flexible</h2>
+          <p>Check route conditions, opening information and the forecast close to your travel date.</p>
+        </section>
+      </aside>
+    </div>
+    <footer class="site-footer">
+      <div>
+        <p class="eyebrow">A STUDENT TRAVEL GUIDE</p>
+        <h2>SWAT.</h2>
+        <p>Plan thoughtfully · <a href="index.html">Home</a></p>
+      </div>
+      <address>Swat Valley<br>Khyber Pakhtunkhwa, Pakistan</address>
+      <p class="footer-contact">Malam Jabba Resort enquiries<br><a href="mailto:hello@malamjabbaskiresort.com">hello@malamjabbaskiresort.com</a></p>
+      <div class="credits">
+        <strong>Image credits</strong>
+        <ul>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Near_Atrore_(Swat_valley).jpg" target="_blank" rel="noopener">“Near Atrore (Swat valley)”</a> by Sania07, local resized image, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>.</li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Malam-Jabba_swat.jpg" target="_blank" rel="noopener">“Malam-Jabba swat”</a> by Jalal karim khan, local resized image, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>.</li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Mahodand_Lake_Swat.jpg" target="_blank" rel="noopener">“Mahodand Lake Swat”</a> by Maha Amir, local resized image, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>.</li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Kalam,_Swat_Valley.jpg" target="_blank" rel="noopener">“Kalam, Swat Valley”</a> by Basharat Rasul, local resized image, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>.</li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Buddhist-heritage_swatvalley_x002.JPG" target="_blank" rel="noopener">“Buddhist-heritage swatvalley x002”</a> by Isruma, local resized image, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>.</li>
+        </ul>
+      </div>
+      <a class="back-to-top" href="#top">Back to top ↑</a>
+      <small class="copyright">© 2026 Explore Swat · Educational project</small>
+    </footer>
+</body>
+</html>
